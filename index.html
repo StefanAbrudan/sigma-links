@@ -62,7 +62,7 @@ main { width: 100%; max-width: 480px; margin: 0 auto; padding: max(28px, env(saf
 .row small { display: block; margin-top: 3px; color: var(--ink-2); font: 400 13px/1.3 var(--sans); }
 .row .go { flex: none; font: 400 18px/1 var(--sans); color: var(--ink-2); }
 .row.ink { background: var(--ink); color: var(--bg); }
-.row .pic.logo { width: 100px; border-radius: 999px; background: #fff center / 70% auto no-repeat; }
+.row .pic.logo { background: #fff center / 74% auto no-repeat; }
 .row .pic.logo.dark { background-color: var(--ink); }
 .row.ink:active { background: #000; }
 .row.ink .pic { background: var(--rouge); color: #fff; }
@@ -131,12 +131,12 @@ main { transition: opacity 300ms ease; }
       <span class="go" aria-hidden="true">→</span>
     </a>
     <a class="row" href="https://wa.me/6281138312785?text=Hello%20Saz%C3%B3n%2C%20I%20would%20like%20to%20reserve%20a%20table%20for%20Saz%C3%B3n%20Fiesta.%20My%20date%20and%20number%20of%20guests%3A">
-      <span class="pic logo dark" role="img" aria-label="Sazón" style="background-image:url(img/logo-sazon.png);background-size:64% auto"></span>
+      <span class="pic logo dark" role="img" aria-label="Sazón" style="background-image:url(img/logo-sazon.png);background-size:76% auto"></span>
       <span class="txt"><b>Sazón Fiesta</b><small>Thursdays · Regent Canggu · Reserve</small></span>
       <span class="go" aria-hidden="true">→</span>
     </a>
     <a class="row" href="https://wa.me/6281138312785?text=Hello%20Beach%20House%2C%20I%20would%20like%20to%20reserve%20a%20table%20for%20Beach%20House%20Sunset%20Ritual.%20My%20date%20and%20number%20of%20guests%3A">
-      <span class="pic logo dark" role="img" aria-label="Beach House" style="background-image:url(img/logo-beachhouse.png);background-size:84% auto"></span>
+      <span class="pic logo dark" role="img" aria-label="Beach House" style="background-image:url(img/logo-beachhouse-stack.png);background-size:80% auto"></span>
       <span class="txt"><b>Beach House Sunset Ritual</b><small>Thu, Fri, Sat at 6 PM · Reserve</small></span>
       <span class="go" aria-hidden="true">→</span>
     </a>
@@ -172,6 +172,7 @@ main { transition: opacity 300ms ease; }
   </footer>
 </main>
 <script src="silk-curtain.js"></script>
+<script src="track.js?v=1" defer></script>
 <script>
 (() => {
   const q = new URLSearchParams(location.search);
